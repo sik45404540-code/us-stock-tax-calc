@@ -177,7 +177,8 @@ pension.html             연금저축·IRP 세액공제(소득 구분·계좌별
 yearend.html             연말정산 환급금 시뮬레이터(소득·인적공제·4대보험·카드·월세·연금·의료비·교육비·기부금 → 환급액)
 isa.html                 ISA 절세
 fee.html                 수수료·환전우대 비교
-about.html / contact.html / privacy.html
+about.html / contact.html / privacy.html / terms.html
+index.html + guide/      세금 가이드 허브(/guide/)와 5편: 연말정산·종합소득세·해외주식 양도세·퇴직금·취득세
 src/tax.js               양도세 코어
 src/dividend.js          배당·금융소득 코어
 src/isa.js               ISA 코어
