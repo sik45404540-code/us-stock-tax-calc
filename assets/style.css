@@ -310,6 +310,11 @@ a { color: var(--blue-dark); }
 .table td { color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .table td b { color: var(--navy); }
 .table em { color: var(--muted); font-style: normal; font-size: 11px; }
+.table-wrap { overflow-x: auto; margin: 12px 0 14px; -webkit-overflow-scrolling: touch; }
+.table-wrap .table { margin: 0; }
+@media (max-width: 640px) {
+  .table-wrap .table { min-width: 540px; }
+}
 
 .steps, .checklist { margin: 10px 0 0; padding-left: 20px; }
 .steps li, .checklist li { margin-bottom: 8px; font-size: 13.5px; color: var(--ink-2); line-height: 1.7; }
